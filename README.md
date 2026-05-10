@@ -177,6 +177,7 @@ The working process of ring topology is explained below:
 # 9. Simulation Analysis
 
 ## Simulation Screenshot 1 – Packet Initiated
+<img width="1456" height="820" alt="image" src="https://github.com/user-attachments/assets/e3fafbc2-fe7e-43bc-9625-0cc31efd5250" />
 
 - Packet starts from PC7
 - Enters Switch1
@@ -190,6 +191,7 @@ PC7 → Switch1
 ---
 
 ## Simulation Screenshot 2 – Packet at Switch1
+<img width="1456" height="817" alt="image" src="https://github.com/user-attachments/assets/35960dcc-4e4a-43e8-9be2-8c9a12dc1400" />
 
 - Packet forwarded successfully
 - Ring transmission confirmed
@@ -203,6 +205,7 @@ PC7 → Switch1 → Switch9
 ---
 
 ## Simulation Screenshot 3 – Packet Through Switch9 and Switch7
+<img width="1456" height="818" alt="image" src="https://github.com/user-attachments/assets/9498a544-4a87-4dd9-bcfa-68e137662d61" />
 
 - Sequential forwarding observed
 - Correct ring operation verified
@@ -215,6 +218,7 @@ PC7 → Switch1 → Switch9 → Switch7
 ---
 
 ## Simulation Screenshot 4 – Packet Successfully Delivered
+<img width="1456" height="819" alt="image" src="https://github.com/user-attachments/assets/88cbb046-a666-4153-9685-3d1a3bcf7d5a" />
 
 - Packet reaches PC5
 - Status = Successful
